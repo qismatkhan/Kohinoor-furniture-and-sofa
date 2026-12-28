@@ -4,114 +4,314 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kohinoor Furniture and Sofa | Hashimpara</title>
-<meta name="description" content="Kohinoor Furniture and Sofa, Hashimpara Utraula Balrampur. Sofa, bed, almirah, fridge, washing machine and wedding packages.">
+
+<title>Kohinoor Furniture and Sofa | Hashimpara Utraula</title>
+
+<meta name="description" content="Kohinoor Furniture and Sofa, Hashimpara Utraula Balrampur. Sofa, Bed, Almirah, Fridge, Washing Machine, Wedding Packages and Finance Facility.">
+
+<meta name="theme-color" content="#17120d">
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f8f7f4;color:#222}
-header{background:#172333;color:white;padding:20px;text-align:center}
-header h1{color:#e9c77b;font-size:27px}
-header p{margin-top:8px}
-nav{background:#24364b;padding:13px;text-align:center}
-nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
-.hero{background:linear-gradient(120deg,#182a40,#70512d);color:white;text-align:center;padding:65px 18px}
-.hero h2{font-size:34px;color:#f5d68d;margin-bottom:15px}
-.hero p{font-size:17px;line-height:1.7}
-.btn{display:inline-block;background:#e5bd70;color:#172333;padding:13px 23px;border-radius:7px;text-decoration:none;font-weight:bold;margin:18px 5px}
-section{padding:40px 18px;text-align:center}
-h2.section-title{font-size:27px;margin-bottom:12px;color:#26364a}
-.sub{color:#666;margin-bottom:25px}
-.products{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;max-width:950px;margin:auto}
-.product{background:white;border-radius:12px;padding:25px 10px;box-shadow:0 3px 14px #00000012}
-.product .emoji{font-size:43px}
-.product h3{margin:12px 0 6px;color:#29394d}
-.product p{font-size:13px;color:#666}
-.package{background:#1e3045;color:white}
-.package h2{color:#f4d18a}
-.package p{line-height:1.8;margin:15px auto;max-width:600px}
-.about{max-width:750px;margin:auto;line-height:1.9}
-.contact{background:#eee9df}
-.contact p{margin:12px}
-footer{background:#172333;color:white;text-align:center;padding:22px;font-size:13px}
-.whatsapp{position:fixed;right:17px;bottom:20px;background:#20bd65;color:white;padding:14px 19px;border-radius:40px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #0004}
-@media(min-width:650px){
-.products{grid-template-columns:repeat(3,1fr)}
-.hero{padding:90px 20px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;
+background:#faf7f0;
+color:#252018;
+line-height:1.6
+}
+header{
+background:#17120d;
+color:white;
+padding:16px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:12px
+}
+.logo{
+font-size:23px;
+font-weight:bold;
+color:#e8bd69
+}
+nav{display:flex;flex-wrap:wrap;gap:17px}
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px
+}
+nav a:hover{color:#e8bd69}
+
+.hero{
+min-height:440px;
+background:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25)),
+url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1400');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:55px 8%;
+color:white
+}
+.hero h1{
+font-size:clamp(32px,5vw,54px);
+color:#f1ca7c;
+line-height:1.2
+}
+.hero p{font-size:18px;margin:15px 0}
+.btn{
+display:inline-block;
+padding:12px 24px;
+background:#c99a45;
+color:#17120d;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+margin:7px 5px 0 0
+}
+.btn.dark{background:#17120d;color:white}
+
+section{padding:55px 6%}
+.heading{
+text-align:center;
+font-size:30px;
+color:#805a22;
+margin-bottom:28px
+}
+.about{
+max-width:850px;
+margin:auto;
+text-align:center
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px
+}
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 18px rgba(0,0,0,.09);
+transition:.3s
+}
+.card:hover{transform:translateY(-5px)}
+.card img{
+width:100%;
+height:190px;
+object-fit:cover
+}
+.card-content{padding:17px}
+.card h3{color:#805a22;margin-bottom:7px}
+.card p{font-size:14px;color:#555}
+.packages{background:#eee7d9}
+.package{
+background:white;
+padding:24px;
+border-radius:10px;
+text-align:center;
+border:1px solid #d7bd8b
+}
+.package h3{color:#805a22}
+.package p{margin:10px 0}
+.finance{
+background:#21190f;
+color:white;
+text-align:center
+}
+.finance h2{color:#e8bd69}
+.contact{text-align:center}
+.contact p{margin:9px}
+footer{
+background:#17120d;
+color:white;
+text-align:center;
+padding:25px 10px
+}
+footer a{color:#e8bd69;text-decoration:none}
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:18px;
+background:#20b95a;
+color:white;
+padding:13px 17px;
+border-radius:40px;
+text-decoration:none;
+font-weight:bold;
+z-index:10;
+box-shadow:0 3px 12px #777
+}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center}
+.hero{min-height:380px}
+section{padding:40px 5%}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>✦ KOHINOOR ✦</h1>
-<p>FURNITURE AND SOFA</p>
-<p>Quality • Style • Trust</p>
-</header>
-
+<div class="logo">✦ KOHINOOR ✦</div>
 <nav>
 <a href="#home">Home</a>
+<a href="#about">About</a>
 <a href="#products">Products</a>
-<a href="#package">Wedding Packages</a>
+<a href="#packages">Wedding Packages</a>
 <a href="#contact">Contact</a>
 </nav>
+</header>
 
 <div class="hero" id="home">
-<h2>Welcome to Kohinoor</h2>
-<p>Your Trusted Furniture & Electronic Store</p>
-<p>शादी का सारा सामान एक ही जगह पर!</p>
-<a class="btn" href="#products">Explore Products</a>
-<a class="btn" href="https://wa.me/917860843320">WhatsApp Us</a>
+<div>
+<h1>Kohinoor Furniture<br>and Sofa</h1>
+<p>आपके घर की खूबसूरती, हमारी जिम्मेदारी।</p>
+<p>Furniture • Electronics • Wedding Packages</p>
+<a class="btn" href="#products">Our Products</a>
+<a class="btn" href="https://wa.me/917860843320">WhatsApp Now</a>
 </div>
+</div>
+
+<section id="about">
+<h2 class="heading">Welcome to Kohinoor</h2>
+<div class="about">
+<p>
+Kohinoor Furniture and Sofa में आपका स्वागत है।
+आपके घर और शादी के लिए बेहतरीन Furniture,
+Electronics और शादी के पूरे सामान के पैकेज उपलब्ध हैं।
+हमारा उद्देश्य आपको उचित कीमत पर अच्छी क्वालिटी का सामान उपलब्ध कराना है।
+</p>
+</div>
+</section>
 
 <section id="products">
-<h2 class="section-title">Our Products</h2>
-<p class="sub">आपकी जरूरत, हमारी जिम्मेदारी</p>
-<div class="products">
+<h2 class="heading">Our Products</h2>
 
-<div class="product"><div class="emoji">🛋️</div><h3>Sofa Sets</h3><p>Stylish & Luxury Sofa</p></div>
-<div class="product"><div class="emoji">🛏️</div><h3>Beds</h3><p>Double Bed & Maharaja Bed</p></div>
-<div class="product"><div class="emoji">🚪</div><h3>Almirah</h3><p>Beautiful Storage Designs</p></div>
-<div class="product"><div class="emoji">🪑</div><h3>Tables</h3><p>Center & Dining Tables</p></div>
-<div class="product"><div class="emoji">❄️</div><h3>Fridge & Cooler</h3><p>Home Cooling Products</p></div>
-<div class="product"><div class="emoji">🧺</div><h3>Washing Machine</h3><p>Quality Home Appliances</p></div>
-<div class="product"><div class="emoji">🪞</div><h3>Dressing Table</h3><p>Elegant Designs</p></div>
-<div class="product"><div class="emoji">🏠</div><h3>Home Furniture</h3><p>Complete Home Solutions</p></div>
-<div class="product"><div class="emoji">🍽️</div><h3>Household Items</h3><p>Wedding & Kitchen Items</p></div>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700" alt="Sofa">
+<div class="card-content">
+<h3>Luxury Sofa</h3>
+<p>Modern Sofa Set और शानदार डिजाइन।</p>
+<a class="btn" href="https://wa.me/917860843320?text=Sofa%20ki%20jankari%20chahiye">Enquire Now</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700" alt="Bed">
+<div class="card-content">
+<h3>Bed & Furniture</h3>
+<p>Double Bed, Maharaja Bed और शानदार फर्नीचर।</p>
+<a class="btn" href="https://wa.me/917860843320?text=Bed%20ki%20jankari%20chahiye">Enquire Now</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=700" alt="Almirah">
+<div class="card-content">
+<h3>Almirah</h3>
+<p>सुंदर और मजबूत अलमारी के डिजाइन।</p>
+<a class="btn" href="https://wa.me/917860843320?text=Almirah%20ki%20jankari%20chahiye">Enquire Now</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1499933374294-4584851497cc?w=700" alt="Table">
+<div class="card-content">
+<h3>Table & Dressing</h3>
+<p>Center Table, Dressing Table और अन्य सामान।</p>
+<a class="btn" href="https://wa.me/917860843320?text=Table%20ki%20jankari%20chahiye">Enquire Now</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=700" alt="Fridge">
+<div class="card-content">
+<h3>Refrigerator</h3>
+<p>LG और अन्य ब्रांड के Refrigerator।</p>
+<a class="btn" href="https://wa.me/917860843320?text=Fridge%20ki%20jankari%20chahiye">Enquire Now</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=700" alt="Washing Machine">
+<div class="card-content">
+<h3>Washing Machine</h3>
+<p>Automatic और Semi Automatic Washing Machine।</p>
+<a class="btn" href="https://wa.me/917860843320?text=Washing%20Machine%20ki%20jankari%20chahiye">Enquire Now</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1631545806609-8c7f7d4c4a3a?w=700" alt="Cooler">
+<div class="card-content">
+<h3>Cooler & Electronics</h3>
+<p>Cooler, Mixer, Iron और अन्य Electronic सामान।</p>
+<a class="btn" href="https://wa.me/917860843320?text=Electronics%20ki%20jankari%20chahiye">Enquire Now</a>
+</div>
+</div>
 
 </div>
 </section>
 
-<section class="package" id="package">
-<h2>Wedding Special Packages</h2>
-<p>शादी का सारा सामान पैकेज में उपलब्ध है।</p>
-<p>Furniture • Sofa • Bed • Almirah • Fridge • Washing Machine • Kitchen Items</p>
-<p><strong>आपके बजट के अनुसार शादी के शानदार पैकेज।</strong></p>
-<p>Finance सुविधा उपलब्ध</p>
-<a class="btn" href="https://wa.me/917860843320?text=Wedding%20package%20ki%20jankari%20chahiye">Get Package Details</a>
-</section>
-
-<section>
-<h2 class="section-title">Why Choose Kohinoor?</h2>
+<section class="packages" id="packages">
+<h2 class="heading">Wedding Special Packages</h2>
 <div class="about">
-<p>आपके अपने शहर में फर्नीचर और इलेक्ट्रॉनिक सामान की भरोसेमंद दुकान।</p>
-<p>बेहतरीन डिजाइन, शानदार विकल्प और आपके बजट के अनुसार सामान।</p>
-<p>हमारा उद्देश्य है आपको अच्छी क्वालिटी और बेहतर सेवा देना।</p>
+<p>शादी का सारा सामान एक ही जगह पर उपलब्ध।</p>
+</div>
+<div class="grid">
+
+<div class="package">
+<h3>Furniture Package</h3>
+<p>Bed • Sofa • Table • Almirah</p>
+<a class="btn" href="https://wa.me/917860843320?text=Furniture%20Package%20ki%20jankari">Details</a>
+</div>
+
+<div class="package">
+<h3>Electronics Package</h3>
+<p>Fridge • Washing Machine • Cooler • Mixer</p>
+<a class="btn" href="https://wa.me/917860843320?text=Electronics%20Package%20ki%20jankari">Details</a>
+</div>
+
+<div class="package">
+<h3>Complete Wedding Package</h3>
+<p>शादी का पूरा सामान एक साथ।</p>
+<a class="btn" href="https://wa.me/917860843320?text=Complete%20Wedding%20Package%20ki%20jankari">Details</a>
+</div>
+
 </div>
 </section>
 
-<section class="contact" id="contact">
-<h2 class="section-title">Visit Our Store</h2>
-<p><strong>Kohinoor Furniture and Sofa</strong></p>
+<section class="finance">
+<h2>Finance Facility Available</h2>
+<p>आसान फाइनेंस सुविधा उपलब्ध।</p>
+<p>अधिक जानकारी के लिए आज ही संपर्क करें।</p>
+<a class="btn" href="https://wa.me/917860843320">Contact on WhatsApp</a>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="heading">Contact Us</h2>
+
+<h3>Kohinoor Furniture and Sofa</h3>
 <p>📍 Hashimpara, Mahuadhani Marg, Kali Mata Mandir ke Bagal</p>
 <p>Utraula, Balrampur, Uttar Pradesh</p>
+
 <p>📞 7860843320</p>
 <p>📞 8932994302</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Kali+Mata+Mandir+Hashimpara+Utraula+Balrampur">Find Our Shop</a>
+
+<a class="btn" href="tel:7860843320">Call Now</a>
+<a class="btn" href="https://wa.me/917860843320">WhatsApp</a>
+<a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=Kohinoor+Furniture+Hashimpara+Utraula+Balrampur">Google Maps</a>
 </section>
 
 <footer>
 <p>© 2026 Kohinoor Furniture and Sofa</p>
 <p>Hashimpara, Utraula, Balrampur, U.P.</p>
+<p>Quality • Trust • Satisfaction</p>
 </footer>
 
 <a class="whatsapp" href="https://wa.me/917860843320">WhatsApp</a>
